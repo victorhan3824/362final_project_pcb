@@ -10795,16 +10795,6 @@
 		)
 		(uuid "9dbdd16e-c37e-4749-b0be-9eeb7e6f6892")
 	)
-	(label "GPIO21"
-		(at 153.67 237.49 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "a10f2521-ddf5-4f89-bef4-e7f8c68c0f0f")
-	)
 	(label "GPIO16"
 		(at 331.47 137.16 270)
 		(effects
@@ -11034,6 +11024,16 @@
 			(justify left bottom)
 		)
 		(uuid "f1cd9429-f428-4013-90fe-8e96a584bcdc")
+	)
+	(label "GPIO47"
+		(at 153.67 237.49 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "f486d004-fa90-4102-8722-a97f3b8ba9f4")
 	)
 	(label "GPIO12"
 		(at 341.63 137.16 270)
@@ -18064,28 +18064,28 @@
 			)
 		)
 		(pin "4"
-			(uuid "c523b3f3-5498-4c6c-ae12-8931738a5e31")
+			(uuid "c523b3f3-5498-4c6c-ae12-8931738a5e32")
 		)
 		(pin "7"
-			(uuid "3007df01-7c82-49f6-a051-71166b51852d")
+			(uuid "3007df01-7c82-49f6-a051-71166b51852e")
 		)
 		(pin "3"
-			(uuid "4c1e20b2-1f81-4c9c-a69b-84b4665679df")
+			(uuid "4c1e20b2-1f81-4c9c-a69b-84b4665679e0")
 		)
 		(pin "6"
-			(uuid "d040c6e7-a60a-4af0-9ed5-fb262785bd37")
+			(uuid "d040c6e7-a60a-4af0-9ed5-fb262785bd38")
 		)
 		(pin "1"
-			(uuid "16b37b23-16aa-42cf-8095-a90233ec4b05")
+			(uuid "16b37b23-16aa-42cf-8095-a90233ec4b06")
 		)
 		(pin "2"
-			(uuid "d861e29d-2409-4a4d-82e6-a1162565d837")
+			(uuid "d861e29d-2409-4a4d-82e6-a1162565d838")
 		)
 		(pin "5"
-			(uuid "6926dba2-f946-4219-90e3-2e1979e67189")
+			(uuid "6926dba2-f946-4219-90e3-2e1979e6718a")
 		)
 		(pin "8"
-			(uuid "6a1ba5ad-7aaf-4c8a-85ff-58835978f895")
+			(uuid "6a1ba5ad-7aaf-4c8a-85ff-58835978f896")
 		)
 		(instances
 			(project "final_project_pcb_exp"
@@ -20806,28 +20806,28 @@
 			)
 		)
 		(pin "4"
-			(uuid "c523b3f3-5498-4c6c-ae12-8931738a5e31")
+			(uuid "c523b3f3-5498-4c6c-ae12-8931738a5e33")
 		)
 		(pin "7"
-			(uuid "3007df01-7c82-49f6-a051-71166b51852d")
+			(uuid "3007df01-7c82-49f6-a051-71166b51852f")
 		)
 		(pin "3"
-			(uuid "4c1e20b2-1f81-4c9c-a69b-84b4665679df")
+			(uuid "4c1e20b2-1f81-4c9c-a69b-84b4665679e1")
 		)
 		(pin "6"
-			(uuid "d040c6e7-a60a-4af0-9ed5-fb262785bd37")
+			(uuid "d040c6e7-a60a-4af0-9ed5-fb262785bd39")
 		)
 		(pin "1"
-			(uuid "16b37b23-16aa-42cf-8095-a90233ec4b05")
+			(uuid "16b37b23-16aa-42cf-8095-a90233ec4b07")
 		)
 		(pin "2"
-			(uuid "d861e29d-2409-4a4d-82e6-a1162565d837")
+			(uuid "d861e29d-2409-4a4d-82e6-a1162565d839")
 		)
 		(pin "5"
-			(uuid "6926dba2-f946-4219-90e3-2e1979e67189")
+			(uuid "6926dba2-f946-4219-90e3-2e1979e6718b")
 		)
 		(pin "8"
-			(uuid "6a1ba5ad-7aaf-4c8a-85ff-58835978f895")
+			(uuid "6a1ba5ad-7aaf-4c8a-85ff-58835978f897")
 		)
 		(instances
 			(project "final_project_pcb_exp"
